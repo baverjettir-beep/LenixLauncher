@@ -26,7 +26,7 @@ class AllSettings {
         val ignoreNotchLauncher = BooleanSettingUnit("ignoreNotchLauncher", true)
 
         @JvmStatic
-        val resolutionRatio = IntSettingUnit("resolutionRatio", 100)
+        val resolutionRatio = IntSettingUnit("resolutionRatio", 80)
 
         @JvmStatic
         val sustainedPerformance = BooleanSettingUnit("sustainedPerformance", false)
